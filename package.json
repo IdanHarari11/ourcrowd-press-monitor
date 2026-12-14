@@ -4,9 +4,9 @@
   "private": true,
   "description": "Press mentions monitoring and dashboard for OurCrowd portfolio companies",
   "scripts": {
-    "dev": "node init && next dev --turbopack",
-    "build": "node init && next build",
-    "start": "node init && next start",
+    "dev": "node initiate && next dev --turbopack",
+    "build": "node initiate && next build",
+    "start": "node initiate && next start",
     "lint": "eslint .",
     "ingest:companies": "tsx scripts/ingest-companies.ts",
     "collect": "tsx scripts/collect.ts",
